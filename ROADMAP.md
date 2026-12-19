@@ -1,5 +1,7 @@
 # ROADMAP: Gauge
 
+Last updated: 2026-12-19T17:36Z (merged main into task branch)
+
 Roadmap version: 3
 
 This file is the single source of truth for remaining work. It is read before every task and updated after every change.
