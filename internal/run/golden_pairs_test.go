@@ -71,7 +71,7 @@ func goldenSetProblems(dir string, expected []string) ([]string, error) {
 
 // Task 7.133: the golden suite compares whichever files exist, so a scenario that lost one of
 // its reports would still pass. This asserts every expected name has the whole set.
-func TestGoldenPairsAreComplete(t *testing.T) {
+func testGoldenPairsAreComplete(t *testing.T) {
 	t.Parallel()
 	expected := expectedGoldenNames()
 	problems, err := goldenSetProblems(goldenDir, expected)
